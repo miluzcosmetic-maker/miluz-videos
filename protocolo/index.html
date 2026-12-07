@@ -1,0 +1,678 @@
+<title>Protocolo Uñas Largas y Fuertes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE cálido, claro, de a un paso por vez, como una amiga que sabe
+   IDEA onboarding de la clienta: 5 pasos con tiempo, formulario al inicio, poco texto, videos cortos
+   COLOUR blanco cálido, vino #511F40, rosa, dorado #C9A04A como acento
+   TYPE Playfair Display (títulos) + DM Sans (texto) + Montserrat (etiquetas)
+   LAYOUT una columna centrada; en compu, foto o video al costado del texto */
+:root{color-scheme:light;--bg:#FBF8F6;--card:#fff;--ink:#2b1d25;--soft:#6d5a64;--vino:#511F40;--vinof:#511F40;--rosa2:#fbeef4;--oro:#C9A04A;--oro2:#9b7526;--line:#ead9e2;--ok:#2f7a55}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1117;--card:#26171f;--ink:#f5e9ef;--soft:#c9b3bf;--vino:#e7a9c6;--rosa2:#2f1b26;--line:#3d2633;--oro2:#e0bf73;--ok:#8fe3bf}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1117;--card:#26171f;--ink:#f5e9ef;--soft:#c9b3bf;--vino:#e7a9c6;--rosa2:#2f1b26;--line:#3d2633;--oro2:#e0bf73;--ok:#8fe3bf}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--vino);line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,62px)}
+h2{font-size:clamp(30px,4.4vw,42px);font-weight:500}
+h2 b,h1 b{font-weight:700;font-style:italic}
+h3{font-size:20px}
+p{margin:0}
+b{color:var(--vino)}
+.band{padding-block:clamp(44px,7vw,84px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:980px;margin:0 auto}
+.tint{background:var(--rosa2)}
+.dark{background:var(--vinof);color:#f7e8ef}
+.dark h2,.dark h3,.dark b{color:#fff}
+.ojo{font:800 12px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--oro2)}
+.dark .ojo,.hero .ojo{color:var(--oro)}
+.cab{display:grid;gap:10px;margin-bottom:26px}
+.sub{color:var(--soft);font-size:18px;max-width:56ch}
+.dark .sub{color:#f0d3e0}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,52px);align-items:center}
+
+/* hero */
+.hero{background:var(--vinof);color:#f7e8ef;padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+.hero h1{color:#fff;max-width:13ch}
+.hero h1 b{color:#F6E3A1}
+.hero .sub{color:#f0d3e0;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:7px 13px;border-radius:999px;border:1px solid rgba(201,160,74,.6);font-size:14px;color:#f7e8ef}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--oro);box-shadow:0 0 10px var(--oro)}
+.idx{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.idx a{display:grid;gap:4px;height:100%;padding:14px 14px 16px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;transition:background .2s,border-color .2s}
+.idx a:hover{background:rgba(255,255,255,.13);border-color:var(--oro)}
+.idx a:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+.idx .n{font:700 28px/1 "Playfair Display",serif;color:var(--oro)}
+.idx b{color:#fff;font-size:15px;line-height:1.3}
+.idx small{font-size:12.5px;color:#e5c3d4}
+.idx .hecho .n:after{content:" ✓";font:700 16px "DM Sans";color:#8fe3bf}
+
+/* foto y video */
+.foto{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:var(--rosa2);box-shadow:0 18px 40px -22px rgba(63,21,48,.45)}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.vid{margin:0 auto;max-width:270px;width:100%;text-align:center}
+.vf{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#3f1530;box-shadow:0 18px 40px -18px rgba(63,21,48,.5);outline:1px solid rgba(201,160,74,.6);outline-offset:5px}
+.vf video{width:100%;height:100%;object-fit:cover;display:block}
+.vtag{position:absolute;top:12px;left:12px;display:flex;gap:5px;align-items:center;background:rgba(63,21,48,.75);color:#F6E3A1;font:700 11px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.vid figcaption{margin-top:14px;font-size:14px;font-weight:700;opacity:.85}
+
+/* tarjetas */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{font-size:19px;margin-bottom:4px}
+.card p{font-size:15.5px;color:var(--soft)}
+.big{font:700 34px/1 "Playfair Display",serif;color:var(--oro2);display:block;margin-bottom:8px}
+details.mas{margin-top:16px}
+details.mas summary{cursor:pointer;font-weight:700;color:var(--vino);font-size:15px;list-style:none;display:inline-flex;gap:6px;align-items:center}
+details.mas summary::-webkit-details-marker{display:none}
+details.mas summary:after{content:"↓";transition:transform .2s}
+details.mas[open] summary:after{transform:rotate(180deg)}
+details.mas .dent{margin-top:12px;font-size:15.5px;color:var(--soft);display:grid;gap:10px}
+
+/* listas */
+.lis{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.lis li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;font-size:16.5px}
+.lis li:before{content:"✓";width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--rosa2);color:var(--ok);font-weight:700;font-size:14px}
+.lis.no li:before{content:"✕";color:#c0395f}
+.tint .lis li:before{background:var(--card)}
+.col h3{margin-bottom:12px}
+
+/* formulario */
+.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,32px);box-shadow:0 18px 40px -30px rgba(63,21,48,.5)}
+.prog{display:flex;gap:6px;margin-bottom:18px}
+.prog i{flex:1;height:5px;border-radius:9px;background:var(--line);transition:background .3s}
+.prog i.on{background:var(--oro)}
+.preg{border:0;padding:0;margin:0}
+.preg legend{font:700 clamp(21px,3vw,26px)/1.2 "Playfair Display",serif;color:var(--vino);margin-bottom:6px;padding:0}
+.preg .ayuda{font-size:14.5px;color:var(--soft);margin-bottom:16px}
+.ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.op{position:relative}
+.op input{position:absolute;opacity:0;pointer-events:none}
+.op span{display:flex;align-items:center;gap:10px;min-height:58px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;font-size:16px;line-height:1.3;transition:border-color .15s,background .15s}
+.op span:before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--oro)}
+.op input:checked+span{border-color:var(--vino);background:var(--rosa2);font-weight:700}
+.op input:checked+span:before{background:var(--oro);box-shadow:inset 0 0 0 3px var(--card)}
+.op input:focus-visible+span{outline:2px solid var(--oro);outline-offset:2px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#F6E3A1,#D4A645 60%,#B8862E);color:#3f1530;font:800 13.5px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:15px 22px;border-radius:6px;border:0;cursor:pointer;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn:focus-visible,.ghost:focus-visible{outline:3px solid var(--vino);outline-offset:3px}
+.ghost{background:none;border:0;color:var(--vino);font:700 15px "DM Sans",sans-serif;cursor:pointer;padding:10px 4px}
+.ghost:disabled{visibility:hidden}
+.res{display:grid;gap:12px}
+.res h3{font-size:clamp(24px,3.4vw,30px)}
+.tip{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;background:var(--rosa2);border-radius:14px;padding:14px}
+.tip .n{font:700 26px/1 "Playfair Display",serif;color:var(--oro2)}
+.tip p{font-size:16px}
+.check{display:flex;gap:12px;align-items:center;margin-top:6px;padding:14px;border:1.5px dashed var(--oro);border-radius:14px;cursor:pointer;font-size:16px}
+.check input{width:22px;height:22px;accent-color:#511F40;flex:none}
+.privado{font-size:13px;color:var(--soft);margin-top:12px}
+
+/* paso a paso */
+.pilares{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:34px}
+.pil{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;border-top:3px solid var(--oro)}
+.pil .ojo{display:block;margin-bottom:6px}
+.pil h3{font-size:19px;margin-bottom:4px}
+.pil p{font-size:15px;color:var(--soft)}
+.stepper{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,32px)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:22px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;font:700 14px "DM Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--vinof);border-color:var(--vinof);color:#fff}
+.tab:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.mom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(18px,3.5vw,40px);align-items:center}
+.mom+.mom{margin-top:40px;padding-top:40px;border-top:1px solid var(--line)}
+.js .mom+.mom{margin-top:0;padding-top:0;border-top:0}
+.js .mom[hidden]{display:none}
+.mom h3{font-size:clamp(24px,3.4vw,30px);margin:6px 0 14px}
+.pasos{list-style:none;padding:0;margin:0;counter-reset:p;display:grid;gap:10px}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;font-size:16.5px}
+.pasos li:before{content:counter(p);width:34px;height:34px;border-radius:50%;background:var(--vinof);color:#fff;font:700 16px/34px "Playfair Display",serif;text-align:center}
+.dark .pasos li:before{background:var(--oro);color:#3f1530}
+.ojito{margin-top:16px;font-size:15px;background:var(--rosa2);border-left:3px solid var(--oro);padding:11px 14px;border-radius:0 12px 12px 0}
+.dark .ojito{background:rgba(255,255,255,.08);color:#f7e8ef}
+.media{display:grid;gap:14px}
+.mom .foto{max-width:340px;width:100%;margin:0 auto}
+
+/* cierre */
+.fin{text-align:center;max-width:640px;margin:0 auto;display:grid;gap:16px;justify-items:center}
+.fin .msg{font-size:14px;color:var(--soft);min-height:1.4em}
+.consulta{margin-top:40px}
+.fuentes{font-size:14px;color:var(--soft);display:grid;gap:6px;padding-left:18px;margin:0}
+.fuentes a{color:var(--vino)}
+footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px;border-top:1px solid var(--line)}
+
+
+/* upsell App + productos */
+.dark .app{background:rgba(255,255,255,.05);border:1px solid rgba(232,200,119,.35)}
+.dark .sigue .sub{color:#f0d3e0}
+.dark .it b,.dark .card b{color:var(--vino)}
+.dark .aviso{color:#f0d3e0}
+.dark .consulta .card{color:var(--ink)}
+.app{max-width:860px;margin:0 auto;background:var(--vinof);color:#f7e8ef;border-radius:22px;padding:clamp(22px,4vw,40px);display:grid;gap:20px}
+.app h2{color:#fff;font-size:clamp(30px,4.6vw,44px)}
+.app h2 b{color:#E8C877}
+.app .ojo{color:#E8C877}
+.app .intro{color:#f0d3e0;font-size:18px;max-width:52ch}
+.gana{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gana li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;font-size:16px;line-height:1.5}
+.gana li::before{content:"";width:22px;height:22px;margin-top:2px;border-radius:50%;background:#E8C877 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23511F40' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.gana b{color:#fff}
+.sigue{max-width:860px;margin:40px auto 0}
+.sigue h2{font-size:clamp(28px,4vw,38px)}
+.sigue .sub{margin-top:10px}
+.items{display:grid;gap:12px;margin-top:22px}
+.it{display:grid;grid-template-columns:30px 84px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 16px 12px 14px;cursor:pointer;transition:border-color .2s,background .2s}
+.it:hover{border-color:#d8b9c9}
+.it.on{border-color:var(--vino);background:var(--rosa2)}
+.it input[type=checkbox]{width:24px;height:24px;accent-color:#511F40;margin:0}
+.it .th{width:84px;height:84px;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.it .th img{width:100%;height:100%;object-fit:contain}
+.it .th.appi{background:linear-gradient(160deg,#6b2a55,#3d1530);display:grid;place-items:center}
+.it .nom{font-weight:700;color:var(--ink);font-size:17px;line-height:1.3}
+.it .det{font-size:14.5px;color:var(--soft);margin-top:2px}
+.it select{margin-top:8px;font:500 15px "DM Sans",sans-serif;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+.pr{text-align:right;white-space:nowrap}
+.pr s{display:block;font-size:14px;color:var(--soft)}
+.pr strong{font:700 20px "DM Sans",sans-serif;color:var(--vino)}
+.pr .off{display:inline-block;margin-top:4px;font:800 11.5px Montserrat,sans-serif;letter-spacing:.06em;background:#C9A04A;color:#2b1d25;border-radius:99px;padding:3px 8px}
+.pr .unico{display:block;font-size:13px;color:var(--soft)}
+.tot{position:sticky;bottom:0;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(43,29,37,.06)}
+.tot .t1{font-size:14px;color:var(--soft)}
+.tot .t2{font:700 28px "Playfair Display",serif;color:var(--vino);white-space:nowrap}
+.tot .ah{font-size:14px;color:var(--ok);font-weight:700}
+.tot .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.appsel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border:2px solid rgba(232,200,119,.5);border-radius:16px;padding:14px 18px;cursor:pointer;background:rgba(255,255,255,.05);transition:background .2s,border-color .2s}
+.appsel.on{background:rgba(232,200,119,.16);border-color:#E8C877}
+.appsel .l{display:flex;align-items:center;gap:14px}
+.appsel input{width:26px;height:26px;accent-color:#C9A04A;margin:0}
+.appsel .q{font-weight:700;color:#fff;font-size:18px;line-height:1.25}
+.appsel .q small{display:block;font-weight:400;font-size:14px;color:#f0d3e0}
+.appsel .m{font:700 clamp(28px,4vw,36px)/1 "Playfair Display",serif;color:#fff;white-space:nowrap;text-align:right}
+.appsel .m small{display:block;font:500 13px "DM Sans",sans-serif;color:#f0d3e0;margin-top:4px}
+.aviso{font-size:14px;color:var(--soft);text-align:center;margin-top:10px;min-height:1.4em}
+@media (max-width:600px){.it{grid-template-columns:26px 64px minmax(0,1fr);row-gap:8px}.it .th{width:64px;height:64px}.pr{grid-column:3;text-align:left}.pr s{display:inline;margin-right:6px}.tot .btn{width:100%}}
+
+/* niveles */
+.lockcard{display:none}
+.js section.locked>*:not(.lockcard){display:none!important}
+.js section.locked .lockcard{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:center;max-width:720px;margin:0 auto;padding:22px 24px;border:2px dashed var(--line);border-radius:18px;background:var(--card)}
+.js section.locked{padding-block:28px}
+.dark .lockcard{background:rgba(255,255,255,.05)!important;border-color:rgba(255,255,255,.25)!important}
+.lockcard h3{margin:4px 0 2px}
+.lockcard p{font-size:15px;color:var(--soft)}
+.dark .lockcard p{color:#f0d3e0}
+.nextwrap{text-align:center;margin-top:36px}
+.idx .bloq{opacity:.45}
+.idx .bloq .n:after{content:" ·";color:#e5c3d4}
+.idx .actual{border-color:var(--oro);background:rgba(201,160,74,.16)}
+
+/* aparición */
+.rv{transition:opacity .7s ease,transform .7s ease}
+.rv.pre{opacity:0;transform:translateY(22px)}
+
+@media (max-width:820px){
+ .idx{grid-template-columns:minmax(0,1fr);gap:8px}
+ .idx a{grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 14px}
+ .two,.mom{grid-template-columns:minmax(0,1fr)}
+ .pilares{grid-template-columns:minmax(0,1fr)}
+ .hero .vid{margin-top:8px}
+ .orden-foto{order:-1}
+}
+@media (max-width:420px){.ops{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv,.rv.pre{transition:none;opacity:1;transform:none}}
+</style>
+
+<header class="band hero">
+ <div class="in two">
+  <div>
+   <div class="ojo">MiLuz · Tu guía de tratamiento</div>
+   <h1 style="margin-top:14px">Protocolo Uñas <b>Largas y Fuertes</b></h1>
+   <p class="sub">Cinco pasos cortos para que tus uñas vuelvan a crecer fuertes y tu color te dure. Guardá esta página: vas a volver.</p>
+   <span class="chip"><i></i>Te lleva 15 minutos en total</span>
+  </div>
+  <figure class="vid">
+   <div class="vf"><video src="bienvenida.mp4" muted loop playsinline preload="metadata" aria-label="Video de bienvenida"></video><span class="vtag">▶ Bienvenida</span></div>
+   <figcaption>Empezá por acá: 1 minuto</figcaption>
+  </figure>
+ </div>
+ <div class="in">
+  <ol class="idx">
+   <li><a href="#paso1" data-p="1"><span class="n">1</span><b>Contanos de tus uñas</b><small>2 min</small></a></li>
+   <li><a href="#paso2" data-p="2"><span class="n">2</span><b>Entendé tu uña</b><small>3 min</small></a></li>
+   <li><a href="#paso3" data-p="3"><span class="n">3</span><b>Lo que dejás de hacer</b><small>2 min</small></a></li>
+   <li><a href="#paso4" data-p="4"><span class="n">4</span><b>Tu rutina, paso a paso</b><small>6 min</small></a></li>
+   <li><a href="#paso5" data-p="5"><span class="n">5</span><b>El truco del color</b><small>2 min</small></a></li>
+  </ol>
+ </div>
+</header>
+
+<!-- PASO 1 -->
+<section class="band rv" id="paso1">
+ <div class="in" style="max-width:760px">
+  <div class="cab">
+   <div class="ojo">Paso 1 · 2 minutos</div>
+   <h2>Contanos de tus <b>uñas</b></h2>
+   <p class="sub">Cuatro preguntas para saber de dónde partís. Al final te decimos en qué enfocarte.</p>
+  </div>
+  <form class="form" id="quiz" onsubmit="return false">
+   <div class="prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+   <fieldset class="preg" data-q="estado">
+    <legend>¿Cómo están tus uñas hoy?</legend>
+    <p class="ayuda">Elegí la que más se parece.</p>
+    <div class="ops">
+     <label class="op"><input type="radio" name="estado" value="capas"><span>Se abren en capas en la punta</span></label>
+     <label class="op"><input type="radio" name="estado" value="quiebran"><span>Se quiebran o se doblan</span></label>
+     <label class="op"><input type="radio" name="estado" value="finas"><span>Finitas y blandas</span></label>
+     <label class="op"><input type="radio" name="estado" value="cortas"><span>Están bien, pero no logro el largo</span></label>
+    </div>
+   </fieldset>
+   <fieldset class="preg" data-q="usaba">
+    <legend>¿Qué te ponías hasta ahora?</legend>
+    <p class="ayuda">Lo que más usaste en el último año.</p>
+    <div class="ops">
+     <label class="op"><input type="radio" name="usaba" value="semi"><span>Semipermanente o kapping</span></label>
+     <label class="op"><input type="radio" name="usaba" value="esculpidas"><span>Esculpidas o acrílicas</span></label>
+     <label class="op"><input type="radio" name="usaba" value="comun"><span>Esmalte común</span></label>
+     <label class="op"><input type="radio" name="usaba" value="nada"><span>Nada, las llevo naturales</span></label>
+    </div>
+   </fieldset>
+   <fieldset class="preg" data-q="retiro">
+    <legend>¿Cómo te lo sacabas?</legend>
+    <p class="ayuda">Acá suele estar la causa.</p>
+    <div class="ops">
+     <label class="op"><input type="radio" name="retiro" value="lima"><span>Con lima o torno</span></label>
+     <label class="op"><input type="radio" name="retiro" value="acetona"><span>Con acetona pura</span></label>
+     <label class="op"><input type="radio" name="retiro" value="arrancaba"><span>Me lo arrancaba</span></label>
+     <label class="op"><input type="radio" name="retiro" value="algodon"><span>Con algodón y quitaesmalte, o no aplica</span></label>
+    </div>
+   </fieldset>
+   <fieldset class="preg" data-q="platos">
+    <legend>¿Lavás los platos sin guantes?</legend>
+    <p class="ayuda">El agua con detergente es la causa número uno de la uña que se abre.</p>
+    <div class="ops">
+     <label class="op"><input type="radio" name="platos" value="siempre"><span>Casi siempre</span></label>
+     <label class="op"><input type="radio" name="platos" value="aveces"><span>A veces</span></label>
+     <label class="op"><input type="radio" name="platos" value="nunca"><span>No, uso guantes</span></label>
+    </div>
+   </fieldset>
+   <div class="res" id="res" hidden>
+    <div class="ojo">Tu punto de partida</div>
+    <h3 id="resT">Esto es en lo que te vas a enfocar</h3>
+    <div id="tips" class="res"></div>
+    <label class="check"><input type="checkbox" id="foto"><span><b>Sacale una foto a tus manos hoy</b>, con luz de día. Es tu día 1: en unos meses la vas a querer comparar.</span></label>
+    <a class="btn" href="#paso2" style="justify-self:start;margin-top:6px">Seguir al paso 2 →</a>
+   </div>
+   <div class="nav" id="qnav">
+    <button type="button" class="ghost" id="qPrev">← Anterior</button>
+    <button type="button" class="btn" id="qNext" disabled>Siguiente</button>
+   </div>
+   <p class="privado">Tus respuestas quedan solo en tu celular.</p>
+  </form>
+ </div>
+</section>
+
+<!-- PASO 2 -->
+<section class="band tint rv" id="paso2">
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 2 · bloqueado</div><h3>Entendé tu uña</h3><p>Se desbloquea cuando terminás el paso 1.</p></div></div>
+ <div class="in">
+  <div class="two">
+   <div>
+    <div class="cab">
+     <div class="ojo">Paso 2 · 3 minutos</div>
+     <h2>Entendé tu <b>uña</b></h2>
+     <p class="sub">Tu uña es como un hojaldre: capitas finas pegadas entre sí. Cuando se despegan, se abre y se quiebra. La clave no es endurecerla: es <b>proteger esas capas</b>.</p>
+    </div>
+    <div class="cards">
+     <div class="card"><span class="big">3,5 mm</span><p>Es lo que crece por mes. Con los años, un poco menos.</p></div>
+     <div class="card"><span class="big">4 a 6</span><p>Meses para que se renueve entera. Por eso es un proceso.</p></div>
+    </div>
+   </div>
+   <figure class="foto"><img src="capas.jpg" alt="Macro de la punta de una uña natural, donde se ven sus capas"></figure>
+  </div>
+
+  <div class="two" style="margin-top:clamp(44px,7vw,72px)">
+   <figure class="foto orden-foto"><img src="debil.jpg" alt="Uña débil que se abre en capas en la punta"></figure>
+   <div>
+    <h3 style="font-size:clamp(24px,3.4vw,30px);margin-bottom:8px">¿Por qué se debilitó?</h3>
+    <p class="sub" style="margin-bottom:18px">Casi nunca es solo la edad. Lo más común está en lo que le pasa todos los días, y eso se puede cambiar.</p>
+    <ul class="lis no">
+     <li><span><b>Retiros agresivos.</b> Limar, raspar o arrancar se lleva capas. Hay casos medidos con la uña a la mitad de su espesor.</span></li>
+     <li><span><b>Agua y detergente.</b> Mojar y secar muchas veces al día despega las capas.</span></li>
+     <li><span><b>Los años y la menopausia.</b> La uña crece más lento y pierde la grasa que pega sus capas.</span></li>
+     <li><span><b>Endurecedores.</b> Una uña rígida no se dobla: se parte.</span></li>
+    </ul>
+    <details class="mas"><summary>De dónde sale cada dato</summary>
+     <div class="dent"><ul class="fuentes">
+      <li>Crecimiento de ~3,5 mm por mes: <a href="https://pubmed.ncbi.nlm.nih.gov/19744178/">Yaemsiri, 2010</a></li>
+      <li>Crece más lento con la edad: <a href="https://pubmed.ncbi.nlm.nih.gov/448171/">Orentreich, 1979</a></li>
+      <li>Lámina reducida a la mitad tras acetona y raspado: <a href="https://pubmed.ncbi.nlm.nih.gov/22360331/">Chen y Tosti, 2012</a></li>
+      <li>Efectos después de retirar el gel, 2.118 mujeres: Putek, 2020</li>
+      <li>Uñas en la menopausia, 1.457 mujeres: British Journal of Dermatology, 2026</li>
+      <li>Uñas frágiles y endurecedores: <a href="https://cdn.mdedge.com/files/s3fs-public/Document/September-2017/022120598.pdf">Draelos, 2009</a></li>
+     </ul></div>
+    </details>
+   </div>
+  </div>
+ </div>
+ <div class="nextwrap"><button type="button" class="btn" data-unlock="3">Listo · Desbloquear paso 3</button></div>
+</section>
+
+<!-- PASO 3 -->
+<section class="band rv" id="paso3">
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 3 · bloqueado</div><h3>Lo que dejás de hacer</h3><p>Se desbloquea cuando terminás el paso 2.</p></div></div>
+ <div class="in">
+  <div class="cab">
+   <div class="ojo">Paso 3 · 2 minutos</div>
+   <h2>Lo que dejás de <b>hacer</b></h2>
+   <p class="sub">La rutina protege tu uña. Estos hábitos deciden cuánto te dura.</p>
+  </div>
+  <div class="two" style="align-items:start">
+   <div style="display:grid;gap:30px">
+    <div class="col"><h3>Desde hoy</h3>
+     <ul class="lis">
+      <li><span><b>Guantes</b> para lavar los platos y limpiar.</span></li>
+      <li><span><b>Secá bien las manos</b> cada vez que te las mojás.</span></li>
+      <li><span><b>Agua tibia</b>, nunca muy caliente ni en remojo.</span></li>
+     </ul>
+    </div>
+    <div class="col"><h3>Nunca más</h3>
+     <ul class="lis no">
+      <li><span>Arrancar o raspar el esmalte.</span></li>
+      <li><span>Cortar la cutícula: protege donde nace la uña.</span></li>
+      <li><span>Usar la uña de herramienta.</span></li>
+      <li><span>Endurecedores además del tratamiento.</span></li>
+     </ul>
+    </div>
+   </div>
+   <figure class="foto"><img src="guantes.jpg" alt="Manos con guantes lavando un plato"></figure>
+  </div>
+ </div>
+ <div class="nextwrap"><button type="button" class="btn" data-unlock="4">Listo · Desbloquear paso 4</button></div>
+</section>
+
+<!-- PASO 4 -->
+<section class="band tint rv" id="paso4">
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 4 · bloqueado</div><h3>Tu rutina, paso a paso</h3><p>Se desbloquea cuando terminás el paso 3.</p></div></div>
+ <div class="in">
+  <div class="cab">
+   <div class="ojo">Paso 4 · 6 minutos</div>
+   <h2>Tu rutina, <b>paso a paso</b></h2>
+   <p class="sub">Tres pilares que van juntos: cada uno hace algo que los otros no pueden.</p>
+  </div>
+  <div class="pilares">
+   <div class="pil"><span class="ojo">Pilar 1 · Cuidado</span><h3>Óleo Revitalizante</h3><p>De noche, en la base. Nutre donde nace la uña y acompaña un crecimiento sano.</p></div>
+   <div class="pil"><span class="ojo">Pilar 2 · Tratamiento</span><h3>Tratamiento Fénix</h3><p>Repara, fortalece y protege desde la base. Calcio para la resistencia, ácido hialurónico para la flexibilidad.</p></div>
+   <div class="pil"><span class="ojo">Pilar 3 · Protección</span><h3>Ultra Efecto Gel</h3><p>El color, arriba del Fénix. Seca al aire y se retira con algodón. Va después: primero se repara.</p></div>
+  </div>
+
+  <div class="stepper" id="stepper">
+   <div class="tabs" role="tablist" aria-label="Momentos de tu rutina">
+    <button class="tab" role="tab" aria-selected="true">1 · Antes de empezar</button>
+    <button class="tab" role="tab" aria-selected="false">2 · Aplicar el Fénix</button>
+    <button class="tab" role="tab" aria-selected="false">3 · De noche</button>
+    <button class="tab" role="tab" aria-selected="false">4 · Limar</button>
+    <button class="tab" role="tab" aria-selected="false">5 · Retirar</button>
+   </div>
+
+   <div class="mom" role="tabpanel">
+    <div>
+     <div class="ojo">Momento 1 · Una sola vez</div>
+     <h3>Antes de empezar</h3>
+     <ol class="pasos">
+      <li><span><b>Sacá todo resto de esmalte</b> con algodón y quitaesmalte sin acetona.</span></li>
+      <li><span><b>Si los bordes están muy abiertos, cortalas cortas.</b> La uña nueva viene sana y el largo llega solo.</span></li>
+      <li><span><b>Lavate y secate bien las manos</b>, sin cremas.</span></li>
+     </ol>
+     <p class="ojito">Al principio, solo tratamiento. Tu color llega después y te va a durar mucho más.</p>
+    </div>
+    <figure class="foto"><img src="hero.jpg" alt="Manos con uñas naturales largas y sanas"></figure>
+   </div>
+
+   <div class="mom" role="tabpanel">
+    <div>
+     <div class="ojo">Momento 2 · Tratamiento Fénix</div>
+     <h3>Cómo aplicar el Fénix</h3>
+     <ol class="pasos">
+      <li><span><b>Descargá el pincel</b> en el borde del frasco: la capa es fina.</span></li>
+      <li><span><b>De la base a la punta</b>, sin tocar la piel. Tres pasadas: centro y costados.</span></li>
+      <li><span><b>Sellá el borde libre</b> pasando el pincel por el filo.</span></li>
+      <li><span><b>Un minuto y listo.</b> Es transparente: se ve prolija y con brillo.</span></li>
+     </ol>
+     <p class="ojito">Las capas se suman unos días sin retirar: así se arma la protección. Cuándo te toca cada cosa lo ves en tu App.</p>
+    </div>
+    <figure class="vid">
+     <div class="vf"><video src="aplicar.mp4" muted loop playsinline preload="metadata" aria-label="Cómo aplicar el Fénix"></video><span class="vtag">▶ Video</span></div>
+     <figcaption>Cómo aplicar el Fénix</figcaption>
+    </figure>
+   </div>
+
+   <div class="mom" role="tabpanel">
+    <div>
+     <div class="ojo">Momento 3 · Todas las noches</div>
+     <h3>De noche, para dejarlas crecer</h3>
+     <ol class="pasos">
+      <li><span><b>Una gota de Óleo</b> en la base de cada uña.</span></li>
+      <li><span><b>Masajeá en círculos un minuto.</b> Activa la circulación donde nace la uña.</span></li>
+      <li><span><b>Dejalo absorber</b> mientras dormís.</span></li>
+     </ol>
+     <p class="ojito">El día que retirás el tratamiento, óleo y masaje a la mañana, a la tarde y a la noche.</p>
+    </div>
+    <figure class="foto"><img src="oleo.jpg" alt="Gota de óleo sobre la cutícula"></figure>
+   </div>
+
+   <div class="mom" role="tabpanel">
+    <div>
+     <div class="ojo">Momento 4 · Cuando haga falta</div>
+     <h3>Limar sin que se abran</h3>
+     <ol class="pasos">
+      <li><span><b>Lima suave</b>, de grano fino. Nunca de metal.</span></li>
+      <li><span><b>En una sola dirección</b>, del costado al centro, sin ir y volver.</span></li>
+      <li><span><b>Forma redondeada u ovalada:</b> así evitás que se quiebren las esquinitas.</span></li>
+     </ol>
+    </div>
+    <figure class="foto"><img src="limar.jpg" alt="Lima suave en una sola dirección"></figure>
+   </div>
+
+   <div class="mom" role="tabpanel">
+    <div>
+     <div class="ojo">Momento 5 · Tratamiento y color</div>
+     <h3>Retirar sin dañar</h3>
+     <ol class="pasos">
+      <li><span><b>Algodón con quitaesmalte sin acetona.</b></span></li>
+      <li><span><b>Apoyalo 10 segundos</b> sobre la uña, sin frotar.</span></li>
+      <li><span><b>Deslizalo de la base a la punta</b> en una pasada.</span></li>
+     </ol>
+     <p class="ojito">Así se retira todo: el tratamiento y el color. Nunca limes ni raspes con palito.</p>
+    </div>
+    <figure class="vid">
+     <div class="vf"><video src="retiro.mp4" muted loop playsinline preload="metadata" aria-label="Retiro con algodón"></video><span class="vtag">▶ Video</span></div>
+     <figcaption>Retiro con algodón, sin dañar</figcaption>
+    </figure>
+   </div>
+
+   <div class="nav" id="sNav" hidden>
+    <button type="button" class="ghost" id="sPrev">← Anterior</button>
+    <button type="button" class="btn" id="sNext">Siguiente</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PASO 5 -->
+<section class="band dark rv" id="paso5">
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 5 · bloqueado</div><h3>El truco del color</h3><p>Se desbloquea cuando terminás el paso 4.</p></div></div>
+ <div class="in two">
+  <div>
+   <div class="cab">
+    <div class="ojo">Paso 5 · 2 minutos</div>
+    <h2>El truco para que tu color dure como un <b>semi</b></h2>
+    <p class="sub">El secreto está en la uña de abajo: sana y pareja, el color se agarra y dura. Por eso primero reparás.</p>
+   </div>
+   <ol class="pasos">
+    <li><span><b>Agitá bien el color.</b></span></li>
+    <li><span><b>Una capa de Fénix</b> como base. Un minuto.</span></li>
+    <li><span><b>Una capa fina de Ultra Efecto Gel</b>, de la base a la punta.</span></li>
+    <li><span><b>Sellá el borde libre</b> con el color.</span></li>
+    <li><span><b>Secado al aire</b>, sin lámpara. Los días siguientes, Fénix encima.</span></li>
+   </ol>
+   <p class="ojito">Dura de 5 a 7 días, y cada vez más a medida que tu uña está sana.</p>
+  </div>
+  <figure class="vid">
+   <div class="vf"><video src="truco.mp4" muted loop playsinline preload="metadata" aria-label="Fénix más color, paso a paso"></video><span class="vtag">▶ Video</span></div>
+   <figcaption>Fénix + color, paso a paso</figcaption>
+  </figure>
+ </div>
+ <div class="nextwrap"><button type="button" class="btn" data-unlock="6">Listo · Ver mi próximo paso</button></div>
+</section>
+
+<!-- CIERRE -->
+<section id="cierre" class="band dark rv" style="border-top:1px solid rgba(255,255,255,.12)">
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Tu próximo paso · bloqueado</div><h3>Lo que sigue después del paso 5</h3><p>Se desbloquea cuando terminás el paso 5.</p></div></div>
+
+ <div class="app">
+  <div>
+   <div class="ojo">App de MiLuz</div>
+   <h2 style="margin-top:10px">Ya sabés qué hacer. <b>Lo difícil es no abandonarlo.</b></h2>
+   <p class="intro" style="margin-top:12px">Si con todo lo que probaste arrancaste con ganas y a las dos semanas lo dejaste, esta vez no vas a estar sola. Creamos la App de MiLuz para acompañarte en todo el proceso.</p>
+  </div>
+  <ul class="gana">
+   <li><span><b>Nunca más te olvidás.</b> Tu calendario día por día y una notificación en el celular cada día, para que no te olvides de aplicar tu tratamiento.</span></li>
+   <li><span><b>Nunca más te quedás sola con tus dudas.</b> Un chat 24/7 con el conocimiento de las dermatólogas y profesionales con los que trabajamos para reparar más de 10.000 uñas en Argentina.</span></li>
+   <li><span><b>Ves cómo avanzás.</b> Semana a semana dejás registradas tus uñas y seguimos tus avances.</span></li>
+   <li><span><b>Tu constancia tiene premio.</b> A medida que completás tu calendario se te van desbloqueando premios: regalos y productos gratis.</span></li>
+   <li><span><b>Sos de las primeras.</b> Descuentos, envío gratis, sorteos, lanzamientos antes que nadie y muestras de lo nuevo.</span></li>
+  </ul>
+  <label class="appsel it-sel" data-p="19900">
+   <span class="l"><input type="checkbox"><span class="q">Sumar la App de MiLuz<small>Todo lo de arriba, desde hoy</small></span></span>
+   <span class="m">$19.900<small>pago único</small></span>
+  </label>
+ </div>
+
+ <div class="sigue">
+  <h2>Y para tu rutina, <b>50% de descuento</b></h2>
+  <p class="sub">Solo desde acá. Tildá lo que quieras sumar a tu compra.</p>
+
+  <div class="items" id="items">
+   <label class="it" data-p="29950">
+    <input type="checkbox">
+    <span class="th"><img src="prod-fenix.jpg" alt="Tratamiento Fénix"></span>
+    <span><span class="nom">Tratamiento Fénix</span><span class="det" style="display:block">No te quedes corta en tu rutina: llevalo ahora con 50% de descuento.</span></span>
+    <span class="pr"><s>$59.900</s><strong>$29.950</strong><br><span class="off">50% OFF</span></span>
+   </label>
+   <label class="it" data-p="9950">
+    <input type="checkbox">
+    <span class="th"><img src="prod-gel.jpg" alt="Ultra Efecto Gel"></span>
+    <span><span class="nom">Ultra Efecto Gel</span><span class="det" style="display:block">Sumá tu color con 50% de descuento.</span><select aria-label="Elegí tu color"><option>Rubí Intenso</option><option>Rojo Tomate</option><option>Rosa Crepé</option><option>Caoba</option><option>Marrón Canela</option><option>Papaya</option><option>Negro</option><option selected>Rojo Love</option><option>Durazno</option><option>Blanco French</option><option>Coral Rosa</option><option>Rosa Viejo</option><option>Blanco Perlado</option><option>Arena</option><option>Verde Perlado</option><option>Destello Dorado</option></select></span>
+    <span class="pr"><s>$19.900</s><strong>$9.950</strong><br><span class="off">50% OFF</span></span>
+   </label>
+   <label class="it" data-p="14915">
+    <input type="checkbox">
+    <span class="th"><img src="prod-oleo.jpg" alt="Óleo Revitalizante"></span>
+    <span><span class="nom">Óleo Revitalizante</span><span class="det" style="display:block">Sumalo a tu rutina de noche con 50% de descuento.</span></span>
+    <span class="pr"><s>$29.830</s><strong>$14.915</strong><br><span class="off">50% OFF</span></span>
+   </label>
+  </div>
+
+  <div class="tot">
+   <div><div class="t1">Tu total</div><div class="t2" id="tt">$0</div><div class="ah" id="ah"></div></div>
+   <a class="btn" href="#" id="go" aria-disabled="true">Agregar a mi compra</a>
+  </div>
+  <p class="aviso" id="av"></p>
+ </div>
+ <div class="in consulta" style="max-width:760px">
+  <details class="mas card"><summary>Cuándo consultar primero con tu médica</summary>
+   <div class="dent">
+    <p>Esta rutina es para uñas débiles por el día a día. Consultá antes si tu uña está amarilla, gruesa o se desmigaja, se despega de la piel o crece partida desde la base. Si tenés alergia a los esmaltes, probá primero en una sola uña.</p>
+   </div>
+  </details>
+ </div>
+</section>
+
+<footer>MiLuz · Cuidado consciente de la uña · ¿Dudas con tu rutina? Escribinos por WhatsApp</footer>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var LS={get:function(k){try{return JSON.parse(localStorage.getItem('mlzProto')||'{}')[k]}catch(e){return undefined}},set:function(k,v){try{var o=JSON.parse(localStorage.getItem('mlzProto')||'{}');o[k]=v;localStorage.setItem('mlzProto',JSON.stringify(o))}catch(e){}}};
+
+/* niveles: cada paso se desbloquea al terminar el anterior */
+var NV=LS.get('nivel')||1,SECS={2:'paso2',3:'paso3',4:'paso4',5:'paso5',6:'cierre'};
+function paint(){for(var n=2;n<=6;n++){var el=document.getElementById(SECS[n]);if(el)el.classList.toggle('locked',n>NV)}
+ [].forEach.call(document.querySelectorAll('.idx a'),function(a){var p=+a.dataset.p;a.classList.toggle('bloq',p>NV);a.classList.toggle('hecho',p<NV);a.classList.toggle('actual',p===NV)})}
+function unlock(n,go){if(n>NV){NV=n;LS.set('nivel',NV)}paint();if(go){var el=document.getElementById(SECS[n]);if(el)setTimeout(function(){el.classList.remove('pre');el.scrollIntoView({behavior:'smooth',block:'start'})},60)}}
+[].forEach.call(document.querySelectorAll('[data-unlock]'),function(b){b.addEventListener('click',function(){unlock(+b.dataset.unlock,true)})});
+if(LS.get('listo')&&NV<2)NV=2;
+paint();
+
+/* formulario */
+var qs=[].slice.call(document.querySelectorAll('#quiz .preg')),bars=[].slice.call(document.querySelectorAll('#quiz .prog i'));
+var prev=document.getElementById('qPrev'),next=document.getElementById('qNext'),res=document.getElementById('res'),qnav=document.getElementById('qnav');
+var i=0,resp=LS.get('resp')||{};
+function val(q){var c=q.querySelector('input:checked');return c?c.value:null}
+function show(n){i=n;qs.forEach(function(q,k){q.hidden=k!==n});res.hidden=true;qnav.hidden=false;
+ bars.forEach(function(b,k){b.classList.toggle('on',k<=n)});prev.disabled=n===0;next.disabled=!val(qs[n]);next.textContent=n===qs.length-1?'Ver mi resultado':'Siguiente'}
+function tips(r){var t=[];
+ if(r.retiro==='lima'||r.retiro==='acetona'||r.retiro==='arrancaba'||r.usaba==='semi'||r.usaba==='esculpidas')t.push('<b>Tu prioridad es el retiro.</b> Desde hoy todo sale con algodón y quitaesmalte sin acetona: así dejás de perder capas (Paso 4, momento 5).');
+ if(r.estado==='capas')t.push('<b>Sellá el borde libre</b> en cada capa de Fénix: es justo donde tus uñas se abren.');
+ if(r.estado==='quiebran')t.push('<b>Tu uña necesita flexibilidad, no dureza.</b> Nada de endurecedores: el Fénix suma calcio y ácido hialurónico para que sea resistente y flexible.');
+ if(r.estado==='finas')t.push('<b>Empezá con las uñas cortas.</b> La uña nueva viene sana y el largo llega solo.');
+ if(r.estado==='cortas')t.push('<b>Tu foco es el largo:</b> óleo con masaje cada noche y limar en una sola dirección.');
+ if(r.platos==='siempre'||r.platos==='aveces')t.push('<b>Guantes para los platos.</b> El agua con detergente es lo que más abre la punta.');
+ t.push('<b>Al principio, solo Fénix.</b> El color llega después, cuando tu uña ya puede sostenerlo.');
+ return t.slice(0,4)}
+function result(){qs.forEach(function(q){q.hidden=true});qnav.hidden=true;bars.forEach(function(b){b.classList.add('on')});
+ document.getElementById('tips').innerHTML=tips(resp).map(function(x,k){return '<div class="tip"><span class="n">'+(k+1)+'</span><p>'+x+'</p></div>'}).join('');
+ res.hidden=false;var a=document.querySelector('.idx a[data-p="1"]');if(a)a.classList.add('hecho')}
+qs.forEach(function(q){q.addEventListener('change',function(){resp[q.dataset.q]=val(q);LS.set('resp',resp);next.disabled=false})});
+prev.addEventListener('click',function(){if(i>0)show(i-1)});
+next.addEventListener('click',function(){if(i<qs.length-1)show(i+1);else{LS.set('listo',true);result();unlock(2,true)}});
+qs.forEach(function(q){var v=resp[q.dataset.q];if(v){var el=q.querySelector('input[value="'+v+'"]');if(el)el.checked=true}});
+if(LS.get('listo'))result();else show(0);
+var foto=document.getElementById('foto');foto.checked=!!LS.get('foto');foto.addEventListener('change',function(){LS.set('foto',foto.checked)});
+
+/* paso a paso */
+var tabs=[].slice.call(document.querySelectorAll('#stepper .tab')),moms=[].slice.call(document.querySelectorAll('#stepper .mom'));
+var sNav=document.getElementById('sNav'),sPrev=document.getElementById('sPrev'),sNext=document.getElementById('sNext'),s=0;
+function step(n,foco){s=n;tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===n);t.tabIndex=k===n?0:-1});moms.forEach(function(m,k){m.hidden=k!==n});
+ sPrev.disabled=n===0;sNext.textContent=n===moms.length-1?'Ir al paso 5 →':'Siguiente';tabs[n].scrollIntoView({block:'nearest',inline:'center'});
+ if(foco)tabs[n].focus();moms[n].querySelectorAll('video').forEach(function(v){vis(v)})}
+tabs.forEach(function(t,k){t.addEventListener('click',function(){step(k)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight')step(Math.min(k+1,tabs.length-1),true);if(e.key==='ArrowLeft')step(Math.max(k-1,0),true)})});
+sPrev.addEventListener('click',function(){if(s>0)step(s-1)});
+sNext.addEventListener('click',function(){if(s<moms.length-1)step(s+1);else unlock(5,true)});
+sNav.hidden=false;step(0);
+
+/* índice: marcar pasos vistos */
+var vistos=LS.get('vistos')||{};
+function marca(p){var a=document.querySelector('.idx a[data-p="'+p+'"]');if(a)a.classList.add('hecho')}
+
+/* videos: se reproducen solo cuando se ven */
+var reduce=false;try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+var vids=[].slice.call(document.querySelectorAll('.vf video'));
+function vis(v){if(reduce){v.controls=true;return}var r=v.getBoundingClientRect();if(r.width&&r.bottom>0&&r.top<innerHeight){var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true})}}
+if(reduce)vids.forEach(function(v){v.controls=true});
+if('IntersectionObserver' in window){
+ var vio=new IntersectionObserver(function(es){es.forEach(function(e){if(reduce)return;if(e.isIntersecting){var p=e.target.play();if(p&&p.catch)p.catch(function(){e.target.controls=true})}else e.target.pause()})},{threshold:.3});
+ vids.forEach(function(v){vio.observe(v)});
+ var pio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.target.id!=='paso1'){var p=e.target.id.slice(4);vistos[p]=1;LS.set('vistos',vistos);marca(p)}})},{threshold:.5});
+ var els=[].slice.call(document.querySelectorAll('.rv'));
+ if(!reduce){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.remove('pre');io.unobserve(en.target)}})},{threshold:.06});
+  els.forEach(function(el){if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pre');io.observe(el)}})}
+}else vids.forEach(function(v){v.controls=true});
+
+/* upsell: seleccionar y total */
+{
+const its=[...document.querySelectorAll('.it,.it-sel')];
+const f=n=>'$'+n.toLocaleString('es-AR');
+function upd(){let t=0,a=0,n=0;its.forEach(l=>{const c=l.querySelector('input').checked;l.classList.toggle('on',c);if(c){n++;const p=+l.dataset.p;t+=p;if(l.querySelector('s'))a+=p}});
+document.getElementById('tt').textContent=f(t);document.getElementById('ah').textContent=a?'Ahorrás '+f(a):'';
+const g=document.getElementById('go');g.setAttribute('aria-disabled',n?'false':'true');g.textContent=n?'Agregar '+n+(n>1?' productos':' producto'):'Agregar a mi compra'}
+its.forEach(l=>{l.querySelector('input').addEventListener('change',upd);const s=l.querySelector('select');if(s)s.addEventListener('change',()=>{l.querySelector('input').checked=true;upd()})});
+document.getElementById('go').addEventListener('click',e=>{e.preventDefault();document.getElementById('av').textContent='En la versión final, este botón te lleva a la tienda con lo que elegiste ya en el carrito.'});
+upd();
+}
+})();
+</script>
