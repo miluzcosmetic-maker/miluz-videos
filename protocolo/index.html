@@ -546,7 +546,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
    <li><span><b>Tu constancia tiene premio.</b> A medida que completás tu calendario se te van desbloqueando premios: regalos y productos gratis.</span></li>
    <li><span><b>Sos de las primeras.</b> Descuentos, envío gratis, sorteos, lanzamientos antes que nadie y muestras de lo nuevo.</span></li>
   </ul>
-  <label class="appsel it-sel" data-p="19900">
+  <label class="appsel it-sel" data-p="19900" data-k="app">
    <span class="l"><input type="checkbox"><span class="q">Sumar la App de MiLuz<small>Todo lo de arriba, desde hoy</small></span></span>
    <span class="m">$19.900<small>pago único</small></span>
   </label>
@@ -557,19 +557,19 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
   <p class="sub">Solo desde acá. Tildá lo que quieras sumar a tu compra.</p>
 
   <div class="items" id="items">
-   <label class="it" data-p="29950">
+   <label class="it" data-p="29950" data-k="fenix">
     <input type="checkbox">
     <span class="th"><img src="prod-fenix.jpg" alt="Tratamiento Fénix"></span>
     <span><span class="nom">Tratamiento Fénix</span><span class="det" style="display:block">No te quedes corta en tu rutina: llevalo ahora con 50% de descuento.</span></span>
     <span class="pr"><s>$59.900</s><strong>$29.950</strong><br><span class="off">50% OFF</span></span>
    </label>
-   <label class="it" data-p="9950">
+   <label class="it" data-p="9950" data-k="gel">
     <input type="checkbox">
     <span class="th"><img src="prod-gel.jpg" alt="Ultra Efecto Gel"></span>
-    <span><span class="nom">Ultra Efecto Gel</span><span class="det" style="display:block">Sumá tu color con 50% de descuento.</span><select aria-label="Elegí tu color"><option>Rubí Intenso</option><option>Rojo Tomate</option><option>Rosa Crepé</option><option>Caoba</option><option>Marrón Canela</option><option>Papaya</option><option>Negro</option><option selected>Rojo Love</option><option>Durazno</option><option>Blanco French</option><option>Coral Rosa</option><option>Rosa Viejo</option><option>Blanco Perlado</option><option>Arena</option><option>Verde Perlado</option><option>Destello Dorado</option></select></span>
+    <span><span class="nom">Ultra Efecto Gel</span><span class="det" style="display:block">Sumá tu color con 50% de descuento.</span><select aria-label="Elegí tu color"><option value="Rubi Intenso">Rubí Intenso</option><option value="Rojo tomate">Rojo Tomate</option><option value="Rosa crepe">Rosa Crepé</option><option value="Caoba">Caoba</option><option value="Marron canela">Marrón Canela</option><option value="Papaya">Papaya</option><option value="Negro">Negro</option><option value="Rojo love" selected>Rojo Love</option><option value="Durazno">Durazno</option><option value="Blanco French">Blanco French</option><option value="Coral rosa">Coral Rosa</option><option value="Rosa viejo">Rosa Viejo</option><option value="Blanco perlado">Blanco Perlado</option><option value="Arena">Arena</option><option value="Verde perlado">Verde Perlado</option><option value="Destello dorado">Destello Dorado</option></select></span>
     <span class="pr"><s>$19.900</s><strong>$9.950</strong><br><span class="off">50% OFF</span></span>
    </label>
-   <label class="it" data-p="14915">
+   <label class="it" data-p="14915" data-k="oleo">
     <input type="checkbox">
     <span class="th"><img src="prod-oleo.jpg" alt="Óleo Revitalizante"></span>
     <span><span class="nom">Óleo Revitalizante</span><span class="det" style="display:block">Sumalo a tu rutina de noche con 50% de descuento.</span></span>
@@ -671,7 +671,11 @@ function upd(){let t=0,a=0,n=0;its.forEach(l=>{const c=l.querySelector('input').
 document.getElementById('tt').textContent=f(t);document.getElementById('ah').textContent=a?'Ahorrás '+f(a):'';
 const g=document.getElementById('go');g.setAttribute('aria-disabled',n?'false':'true');g.textContent=n?'Agregar '+n+(n>1?' productos':' producto'):'Agregar a mi compra'}
 its.forEach(l=>{l.querySelector('input').addEventListener('change',upd);const s=l.querySelector('select');if(s)s.addEventListener('change',()=>{l.querySelector('input').checked=true;upd()})});
-document.getElementById('go').addEventListener('click',e=>{e.preventDefault();document.getElementById('av').textContent='En la versión final, este botón te lleva a la tienda con lo que elegiste ya en el carrito.'});
+document.getElementById('go').addEventListener('click',e=>{e.preventDefault();
+const L=its.filter(l=>l.querySelector('input').checked).map(l=>{const s=l.querySelector('select');return l.dataset.k+(s?':'+s.value:'')});
+if(!L.length){document.getElementById('av').textContent='Tildá lo que quieras sumar.';return}
+document.getElementById('av').textContent='Te llevamos a la tienda con todo en tu carrito…';
+location.href='https://miluzcosmetic.com/productos/app-miluz-acompanamiento-personalizado-148ja/?carrito='+L.map(encodeURIComponent).join(',')});
 upd();
 }
 })();
