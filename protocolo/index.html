@@ -1,21 +1,21 @@
 <title>Protocolo Uñas Largas y Fuertes</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE cálido, claro, de a un paso por vez, como una amiga que sabe
    IDEA onboarding de la clienta: 5 pasos con tiempo, formulario al inicio, poco texto, videos cortos
    COLOUR blanco cálido, vino #511F40, rosa, dorado #C9A04A como acento
    TYPE Playfair Display (títulos) + DM Sans (texto) + Montserrat (etiquetas)
    LAYOUT una columna centrada; en compu, foto o video al costado del texto */
-:root{color-scheme:light;--bg:#FBF8F6;--card:#fff;--ink:#2b1d25;--soft:#6d5a64;--vino:#511F40;--vinof:#511F40;--rosa2:#fbeef4;--oro:#C9A04A;--oro2:#9b7526;--line:#ead9e2;--ok:#2f7a55}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1117;--card:#26171f;--ink:#f5e9ef;--soft:#c9b3bf;--vino:#e7a9c6;--rosa2:#2f1b26;--line:#3d2633;--oro2:#e0bf73;--ok:#8fe3bf}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1117;--card:#26171f;--ink:#f5e9ef;--soft:#c9b3bf;--vino:#e7a9c6;--rosa2:#2f1b26;--line:#3d2633;--oro2:#e0bf73;--ok:#8fe3bf}
+:root{color-scheme:light;--bg:#fff;--card:#fff;--ink:#1d2228;--soft:#4a525c;--vino:#511F40;--vinof:#511F40;--rosa2:#f4f5f7;--oro:#511F40;--oro2:#511F40;--line:#e3e5e8;--ok:#2f7a55}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121417;--card:#1a1d21;--ink:#e9ecef;--soft:#aab1b9;--vino:#e2a6c4;--rosa2:#1b1f23;--line:#2c3137;--oro:#e2a6c4;--oro2:#e2a6c4;--ok:#8fe3bf}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121417;--card:#1a1d21;--ink:#e9ecef;--soft:#aab1b9;--vino:#e2a6c4;--rosa2:#1b1f23;--line:#2c3137;--oro:#e2a6c4;--oro2:#e2a6c4;--ok:#8fe3bf}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--vino);line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;color:var(--vino);line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
 h1{font-size:clamp(38px,6.4vw,62px)}
 h2{font-size:clamp(30px,4.4vw,42px);font-weight:500}
 h2 b,h1 b{font-weight:700;font-style:italic}
@@ -27,7 +27,7 @@ b{color:var(--vino)}
 .tint{background:var(--rosa2)}
 .dark{background:var(--vinof);color:#f7e8ef}
 .dark h2,.dark h3,.dark b{color:#fff}
-.ojo{font:800 12px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--oro2)}
+.ojo{font:800 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--oro2)}
 .dark .ojo,.hero .ojo{color:var(--oro)}
 .cab{display:grid;gap:10px;margin-bottom:26px}
 .sub{color:var(--soft);font-size:18px;max-width:56ch}
@@ -45,10 +45,10 @@ b{color:var(--vino)}
 .idx a{display:grid;gap:4px;height:100%;padding:14px 14px 16px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;transition:background .2s,border-color .2s}
 .idx a:hover{background:rgba(255,255,255,.13);border-color:var(--oro)}
 .idx a:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
-.idx .n{font:700 28px/1 "Playfair Display",serif;color:var(--oro)}
+.idx .n{font:700 28px/1 "Source Serif 4",serif;color:var(--oro)}
 .idx b{color:#fff;font-size:15px;line-height:1.3}
 .idx small{font-size:12.5px;color:#e5c3d4}
-.idx .hecho .n:after{content:" ✓";font:700 16px "DM Sans";color:#8fe3bf}
+.idx .hecho .n:after{content:" ✓";font:700 16px Inter;color:#8fe3bf}
 
 /* foto y video */
 .foto{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:var(--rosa2);box-shadow:0 18px 40px -22px rgba(63,21,48,.45)}
@@ -56,7 +56,7 @@ b{color:var(--vino)}
 .vid{margin:0 auto;max-width:270px;width:100%;text-align:center}
 .vf{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#3f1530;box-shadow:0 18px 40px -18px rgba(63,21,48,.5);outline:1px solid rgba(201,160,74,.6);outline-offset:5px}
 .vf video{width:100%;height:100%;object-fit:cover;display:block}
-.vtag{position:absolute;top:12px;left:12px;display:flex;gap:5px;align-items:center;background:rgba(63,21,48,.75);color:#F6E3A1;font:700 11px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.vtag{position:absolute;top:12px;left:12px;display:flex;gap:5px;align-items:center;background:rgba(63,21,48,.75);color:#F6E3A1;font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
 .vid figcaption{margin-top:14px;font-size:14px;font-weight:700;opacity:.85}
 
 /* tarjetas */
@@ -64,7 +64,7 @@ b{color:var(--vino)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
 .card h3{font-size:19px;margin-bottom:4px}
 .card p{font-size:15.5px;color:var(--soft)}
-.big{font:700 34px/1 "Playfair Display",serif;color:var(--oro2);display:block;margin-bottom:8px}
+.big{font:700 34px/1 "Source Serif 4",serif;color:var(--oro2);display:block;margin-bottom:8px}
 details.mas{margin-top:16px}
 details.mas summary{cursor:pointer;font-weight:700;color:var(--vino);font-size:15px;list-style:none;display:inline-flex;gap:6px;align-items:center}
 details.mas summary::-webkit-details-marker{display:none}
@@ -86,7 +86,7 @@ details.mas .dent{margin-top:12px;font-size:15.5px;color:var(--soft);display:gri
 .prog i{flex:1;height:5px;border-radius:9px;background:var(--line);transition:background .3s}
 .prog i.on{background:var(--oro)}
 .preg{border:0;padding:0;margin:0}
-.preg legend{font:700 clamp(21px,3vw,26px)/1.2 "Playfair Display",serif;color:var(--vino);margin-bottom:6px;padding:0}
+.preg legend{font:700 clamp(21px,3vw,26px)/1.2 "Source Serif 4",serif;color:var(--vino);margin-bottom:6px;padding:0}
 .preg .ayuda{font-size:14.5px;color:var(--soft);margin-bottom:16px}
 .ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .op{position:relative}
@@ -97,15 +97,15 @@ details.mas .dent{margin-top:12px;font-size:15.5px;color:var(--soft);display:gri
 .op input:checked+span:before{background:var(--oro);box-shadow:inset 0 0 0 3px var(--card)}
 .op input:focus-visible+span{outline:2px solid var(--oro);outline-offset:2px}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#F6E3A1,#D4A645 60%,#B8862E);color:#3f1530;font:800 13.5px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:15px 22px;border-radius:6px;border:0;cursor:pointer;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#F6E3A1,#D4A645 60%,#B8862E);color:#3f1530;font:800 13.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:15px 22px;border-radius:6px;border:0;cursor:pointer;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.18)}
 .btn:disabled{opacity:.4;cursor:default}
 .btn:focus-visible,.ghost:focus-visible{outline:3px solid var(--vino);outline-offset:3px}
-.ghost{background:none;border:0;color:var(--vino);font:700 15px "DM Sans",sans-serif;cursor:pointer;padding:10px 4px}
+.ghost{background:none;border:0;color:var(--vino);font:700 15px Inter,sans-serif;cursor:pointer;padding:10px 4px}
 .ghost:disabled{visibility:hidden}
 .res{display:grid;gap:12px}
 .res h3{font-size:clamp(24px,3.4vw,30px)}
 .tip{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;background:var(--rosa2);border-radius:14px;padding:14px}
-.tip .n{font:700 26px/1 "Playfair Display",serif;color:var(--oro2)}
+.tip .n{font:700 26px/1 "Source Serif 4",serif;color:var(--oro2)}
 .tip p{font-size:16px}
 .check{display:flex;gap:12px;align-items:center;margin-top:6px;padding:14px;border:1.5px dashed var(--oro);border-radius:14px;cursor:pointer;font-size:16px}
 .check input{width:22px;height:22px;accent-color:#511F40;flex:none}
@@ -120,7 +120,7 @@ details.mas .dent{margin-top:12px;font-size:15.5px;color:var(--soft);display:gri
 .stepper{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,32px)}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:22px;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;font:700 14px "DM Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.tab{flex:none;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;font:700 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
 .tab[aria-selected="true"]{background:var(--vinof);border-color:var(--vinof);color:#fff}
 .tab:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
 .mom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(18px,3.5vw,40px);align-items:center}
@@ -130,7 +130,7 @@ details.mas .dent{margin-top:12px;font-size:15.5px;color:var(--soft);display:gri
 .mom h3{font-size:clamp(24px,3.4vw,30px);margin:6px 0 14px}
 .pasos{list-style:none;padding:0;margin:0;counter-reset:p;display:grid;gap:10px}
 .pasos li{counter-increment:p;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;font-size:16.5px}
-.pasos li:before{content:counter(p);width:34px;height:34px;border-radius:50%;background:var(--vinof);color:#fff;font:700 16px/34px "Playfair Display",serif;text-align:center}
+.pasos li:before{content:counter(p);width:34px;height:34px;border-radius:50%;background:var(--vinof);color:#fff;font:700 16px/34px "Source Serif 4",serif;text-align:center}
 .dark .pasos li:before{background:var(--oro);color:#3f1530}
 .ojito{margin-top:16px;font-size:15px;background:var(--rosa2);border-left:3px solid var(--oro);padding:11px 14px;border-radius:0 12px 12px 0}
 .dark .ojito{background:rgba(255,255,255,.08);color:#f7e8ef}
@@ -162,24 +162,10 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 .gana li::before{content:"";width:22px;height:22px;margin-top:2px;border-radius:50%;background:#E8C877 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23511F40' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
 .gana b{color:#fff}
 .sigue{max-width:860px;margin:40px auto 0}
-.metodo{max-width:860px;margin:40px auto 0;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--oro);border-radius:22px;padding:clamp(22px,4vw,36px);display:grid;gap:14px}
+.metodo{max-width:860px;margin:40px auto 0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,36px);display:grid;gap:14px}
 .metodo h2{font-size:clamp(28px,4vw,38px)}
 .metodo .intro{margin:0;font-size:17.5px;color:var(--ink);max-width:60ch}
 .metodo .it{margin-top:6px}
-/* cierre vino + App rosita (11/12) */
-.dark .app,.app{background:#F6DCE8;border:0;color:#2b1d25}
-.dark .app h2,.app h2{color:#511F40}
-.dark .app h2 b,.app h2 b{color:#8c3566}
-.dark .app .ojo,.app .ojo{color:#9b7526}
-.app .intro{color:#4a3540}
-.dark .app .gana b,.app .gana b{color:#511F40}
-.app .appsel{border-color:rgba(81,31,64,.35);background:rgba(255,255,255,.55)}
-.app .appsel.on{background:#fff;border-color:#511F40}
-.app .appsel input{accent-color:#511F40}
-.dark .app .appsel .q,.app .appsel .q,.app .appsel .m{color:#511F40}
-.app .appsel .q small,.app .appsel .m small{color:#6d5a64}
-.dark .metodo h2,.dark .metodo b{color:var(--vino)}
-.dark .metodo{color:var(--ink)}
 
 .sigue h2{font-size:clamp(28px,4vw,38px)}
 .sigue .sub{margin-top:10px}
@@ -193,15 +179,15 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 .it .th.appi{background:linear-gradient(160deg,#6b2a55,#3d1530);display:grid;place-items:center}
 .it .nom{font-weight:700;color:var(--ink);font-size:17px;line-height:1.3}
 .it .det{font-size:14.5px;color:var(--soft);margin-top:2px}
-.it select{margin-top:8px;font:500 15px "DM Sans",sans-serif;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+.it select{margin-top:8px;font:500 15px Inter,sans-serif;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
 .pr{text-align:right;white-space:nowrap}
 .pr s{display:block;font-size:14px;color:var(--soft)}
-.pr strong{font:700 20px "DM Sans",sans-serif;color:var(--vino)}
-.pr .off{display:inline-block;margin-top:4px;font:800 11.5px Montserrat,sans-serif;letter-spacing:.06em;background:#C9A04A;color:#2b1d25;border-radius:99px;padding:3px 8px}
+.pr strong{font:700 20px Inter,sans-serif;color:var(--vino)}
+.pr .off{display:inline-block;margin-top:4px;font:800 11.5px Inter,sans-serif;letter-spacing:.06em;background:#C9A04A;color:#2b1d25;border-radius:99px;padding:3px 8px}
 .pr .unico{display:block;font-size:13px;color:var(--soft)}
 .tot{position:sticky;bottom:0;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(43,29,37,.06)}
 .tot .t1{font-size:14px;color:var(--soft)}
-.tot .t2{font:700 28px "Playfair Display",serif;color:var(--vino);white-space:nowrap}
+.tot .t2{font:700 28px "Source Serif 4",serif;color:var(--vino);white-space:nowrap}
 .tot .ah{font-size:14px;color:var(--ok);font-weight:700}
 .tot .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
 .appsel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border:2px solid rgba(232,200,119,.5);border-radius:16px;padding:14px 18px;cursor:pointer;background:rgba(255,255,255,.05);transition:background .2s,border-color .2s}
@@ -210,8 +196,8 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 .appsel input{width:26px;height:26px;accent-color:#C9A04A;margin:0}
 .appsel .q{font-weight:700;color:#fff;font-size:18px;line-height:1.25}
 .appsel .q small{display:block;font-weight:400;font-size:14px;color:#f0d3e0}
-.appsel .m{font:700 clamp(28px,4vw,36px)/1 "Playfair Display",serif;color:#fff;white-space:nowrap;text-align:right}
-.appsel .m small{display:block;font:500 13px "DM Sans",sans-serif;color:#f0d3e0;margin-top:4px}
+.appsel .m{font:700 clamp(28px,4vw,36px)/1 "Source Serif 4",serif;color:#fff;white-space:nowrap;text-align:right}
+.appsel .m small{display:block;font:500 13px Inter,sans-serif;color:#f0d3e0;margin-top:4px}
 .aviso{font-size:14px;color:var(--soft);text-align:center;margin-top:10px;min-height:1.4em}
 @media (max-width:600px){.it{grid-template-columns:26px 64px minmax(0,1fr);row-gap:8px}.it .th{width:64px;height:64px}.pr{grid-column:3;text-align:left}.pr s{display:inline;margin-right:6px}.tot .btn{width:100%}}
 
@@ -243,6 +229,60 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 }
 @media (max-width:420px){.ops{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv,.rv.pre{transition:none;opacity:1;transform:none}}
+
+/* ===== estilo Clínico (11/12) ===== */
+body{font-size:16.5px}
+h1,h2,h3{color:var(--ink);font-weight:700;letter-spacing:-.015em}
+h2{font-weight:700}
+h1 b,h2 b,h3 b{font-style:normal;color:inherit}
+.ojo{font:600 13px Inter,sans-serif;letter-spacing:0;text-transform:none;color:var(--vino)}
+.btn{background:var(--vinof);color:#fff;font:700 15.5px Inter,sans-serif;letter-spacing:0;text-transform:none;border-radius:10px;box-shadow:none;padding:15px 24px}
+:root[data-theme=dark] .btn{background:#7a2f61}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{background:#7a2f61}}
+.hero{background:var(--bg);color:var(--ink);border-top:6px solid #511F40}
+.hero h1{color:var(--ink)}.hero h1 b{color:inherit}
+.hero .ojo{color:var(--vino)}.hero .sub{color:var(--soft)}
+.chip{border-color:var(--line);color:var(--soft)}.chip i{background:#511F40;box-shadow:none}
+.idx a{background:var(--rosa2);border:1px solid var(--line);color:var(--ink)}
+.idx a:hover{background:var(--card);border-color:var(--vino)}
+.idx .n{font-size:24px;color:var(--vino)}.idx b{color:var(--ink)}.idx small{color:var(--soft)}
+.idx .bloq .n:after{color:var(--soft)}
+.idx .actual{border-color:var(--vino);background:var(--card)}
+.foto{box-shadow:none;border-radius:14px}
+.vf{background:#1d2228;box-shadow:none;outline:1px solid var(--line)}
+.vtag{background:rgba(29,34,40,.78);color:#fff}
+.card,.pil,.stepper,.form{border-radius:12px;box-shadow:none}
+.pil{border-top:1px solid var(--line)}
+.big{color:var(--vino);font-size:36px}
+.ojito{border-left:0;border:1px solid var(--line);border-radius:10px;background:var(--rosa2)}
+.tint .ojito{background:var(--card)}
+.op span{border-radius:10px}
+.op span:before{border-color:var(--soft)}
+.op input:checked+span{background:var(--card)}
+.op input:checked+span:before{background:var(--vino)}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.app{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px}
+.app h2{color:var(--ink)}.app h2 b{color:inherit}
+.app .ojo{color:var(--vino)}.app .intro{color:var(--soft)}
+.gana li{padding-top:10px;border-top:1px solid var(--line)}
+.gana li::before{background:#511F40 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.gana b{color:var(--vino)}
+.appsel{background:#511F40;border:2px solid #511F40;border-radius:12px}
+.appsel.on{background:#3d1630;border-color:#3d1630}
+.appsel input{accent-color:#fff}
+.appsel .q,.appsel .m{color:#fff}.appsel .q small,.appsel .m small{color:#ead3df}
+.metodo{border-radius:14px}
+.metodo .ojo{display:inline-block;justify-self:start;background:#f6e9ef;color:#511F40;border-radius:6px;padding:3px 9px}
+.it{border-width:1px;border-radius:12px}
+.it.on{border-color:var(--vino);background:var(--card);box-shadow:0 0 0 1px var(--vino)}
+.it input[type=checkbox]{accent-color:#511F40}
+.pr strong{color:var(--vino)}
+.pr .off{background:#511F40;color:#fff;font:700 11.5px Inter,sans-serif;letter-spacing:0;border-radius:6px}
+.tot{background:#1d2228;border-color:#1d2228;color:#fff;border-radius:12px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.tot .t1{color:#c4cad1}.tot .t2{color:#fff}.tot .ah{color:#8fe3bf}
+.tot .btn{background:#fff;color:#1d2228}
+.consulta .card{background:var(--card)}
+footer{border-top:1px solid var(--line)}
 </style>
 
 <header class="band hero">
@@ -336,7 +376,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 
 <!-- PASO 2 -->
 <section class="band tint rv" id="paso2">
- <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 2 · bloqueado</div><h3>Entendé tu uña</h3><p>Se desbloquea cuando terminás el paso 1.</p></div></div>
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#511F40"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#511F40" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 2 · bloqueado</div><h3>Entendé tu uña</h3><p>Se desbloquea cuando terminás el paso 1.</p></div></div>
  <div class="in">
   <div class="two">
    <div>
@@ -382,7 +422,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 
 <!-- PASO 3 -->
 <section class="band rv" id="paso3">
- <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 3 · bloqueado</div><h3>Lo que dejás de hacer</h3><p>Se desbloquea cuando terminás el paso 2.</p></div></div>
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#511F40"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#511F40" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 3 · bloqueado</div><h3>Lo que dejás de hacer</h3><p>Se desbloquea cuando terminás el paso 2.</p></div></div>
  <div class="in">
   <div class="cab">
    <div class="ojo">Paso 3 · 2 minutos</div>
@@ -415,7 +455,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 
 <!-- PASO 4 -->
 <section class="band tint rv" id="paso4">
- <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 4 · bloqueado</div><h3>Tu rutina, paso a paso</h3><p>Se desbloquea cuando terminás el paso 3.</p></div></div>
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#511F40"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#511F40" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 4 · bloqueado</div><h3>Tu rutina, paso a paso</h3><p>Se desbloquea cuando terminás el paso 3.</p></div></div>
  <div class="in">
   <div class="cab">
    <div class="ojo">Paso 4 · 6 minutos</div>
@@ -523,7 +563,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 
 <!-- PASO 5 -->
 <section class="band rv" id="paso5">
- <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 5 · bloqueado</div><h3>El truco del color</h3><p>Se desbloquea cuando terminás el paso 4.</p></div></div>
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#511F40"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#511F40" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 5 · bloqueado</div><h3>El truco del color</h3><p>Se desbloquea cuando terminás el paso 4.</p></div></div>
  <div class="in two">
   <div>
    <div class="cab">
@@ -549,8 +589,8 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 </section>
 
 <!-- CIERRE -->
-<section id="cierre" class="band dark rv">
- <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Tu próximo paso · bloqueado</div><h3>Lo que sigue después del paso 5</h3><p>Se desbloquea cuando terminás el paso 5.</p></div></div>
+<section id="cierre" class="band tint rv">
+ <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#511F40"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#511F40" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Tu próximo paso · bloqueado</div><h3>Lo que sigue después del paso 5</h3><p>Se desbloquea cuando terminás el paso 5.</p></div></div>
 
  <div class="app">
   <div>
