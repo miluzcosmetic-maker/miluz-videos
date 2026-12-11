@@ -162,6 +162,25 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 .gana li::before{content:"";width:22px;height:22px;margin-top:2px;border-radius:50%;background:#E8C877 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23511F40' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
 .gana b{color:#fff}
 .sigue{max-width:860px;margin:40px auto 0}
+.metodo{max-width:860px;margin:40px auto 0;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--oro);border-radius:22px;padding:clamp(22px,4vw,36px);display:grid;gap:14px}
+.metodo h2{font-size:clamp(28px,4vw,38px)}
+.metodo .intro{margin:0;font-size:17.5px;color:var(--ink);max-width:60ch}
+.metodo .it{margin-top:6px}
+/* cierre vino + App rosita (11/12) */
+.dark .app,.app{background:#F6DCE8;border:0;color:#2b1d25}
+.dark .app h2,.app h2{color:#511F40}
+.dark .app h2 b,.app h2 b{color:#8c3566}
+.dark .app .ojo,.app .ojo{color:#9b7526}
+.app .intro{color:#4a3540}
+.dark .app .gana b,.app .gana b{color:#511F40}
+.app .appsel{border-color:rgba(81,31,64,.35);background:rgba(255,255,255,.55)}
+.app .appsel.on{background:#fff;border-color:#511F40}
+.app .appsel input{accent-color:#511F40}
+.dark .app .appsel .q,.app .appsel .q,.app .appsel .m{color:#511F40}
+.app .appsel .q small,.app .appsel .m small{color:#6d5a64}
+.dark .metodo h2,.dark .metodo b{color:var(--vino)}
+.dark .metodo{color:var(--ink)}
+
 .sigue h2{font-size:clamp(28px,4vw,38px)}
 .sigue .sub{margin-top:10px}
 .items{display:grid;gap:12px;margin-top:22px}
@@ -503,7 +522,7 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 </section>
 
 <!-- PASO 5 -->
-<section class="band dark rv" id="paso5">
+<section class="band rv" id="paso5">
  <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Paso 5 · bloqueado</div><h3>El truco del color</h3><p>Se desbloquea cuando terminás el paso 4.</p></div></div>
  <div class="in two">
   <div>
@@ -530,25 +549,38 @@ footer{text-align:center;font-size:14px;color:var(--soft);padding:30px 16px 46px
 </section>
 
 <!-- CIERRE -->
-<section id="cierre" class="band dark rv" style="border-top:1px solid rgba(255,255,255,.12)">
+<section id="cierre" class="band dark rv">
  <div class="lockcard"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="17" width="26" height="19" rx="5" fill="#C9A04A"/><path d="M13 17v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#C9A04A" stroke-width="3.5"/><circle cx="20" cy="26" r="2.6" fill="#fff"/></svg><div><div class="ojo">Tu próximo paso · bloqueado</div><h3>Lo que sigue después del paso 5</h3><p>Se desbloquea cuando terminás el paso 5.</p></div></div>
 
  <div class="app">
   <div>
    <div class="ojo">App de MiLuz</div>
-   <h2 style="margin-top:10px">Ya sabés qué hacer. <b>Lo difícil es no abandonarlo.</b></h2>
-   <p class="intro" style="margin-top:12px">Si con todo lo que probaste arrancaste con ganas y a las dos semanas lo dejaste, esta vez no vas a estar sola. Creamos la App de MiLuz para acompañarte en todo el proceso.</p>
+   <h2 style="margin-top:10px">Lo difícil no es empezar. <b>Es sostenerlo.</b></h2>
+   <p class="intro" style="margin-top:12px">Nos pasa a todas: arrancamos una rutina con ganas y el día a día nos la complica, porque nuestros hábitos de siempre ya están muy arraigados.</p>
+   <p class="intro" style="margin-top:10px">Cuidar tus uñas tiene que volverse un hábito, y eso pide constancia, sobre todo los primeros 30 días. Por eso creamos la App de MiLuz: para acompañarte en cada uno.</p>
   </div>
   <ul class="gana">
-   <li><span><b>Nunca más te olvidás.</b> Tu calendario día por día y una notificación en el celular cada día, para que no te olvides de aplicar tu tratamiento.</span></li>
-   <li><span><b>Nunca más te quedás sola con tus dudas.</b> Un chat 24/7 con el conocimiento de las dermatólogas y profesionales con los que trabajamos para reparar más de 10.000 uñas en Argentina.</span></li>
-   <li><span><b>Ves cómo avanzás.</b> Semana a semana dejás registradas tus uñas y seguimos tus avances.</span></li>
-   <li><span><b>Tu constancia tiene premio.</b> A medida que completás tu calendario se te van desbloqueando premios: regalos y productos gratis.</span></li>
-   <li><span><b>Sos de las primeras.</b> Descuentos, envío gratis, sorteos, lanzamientos antes que nadie y muestras de lo nuevo.</span></li>
+   <li><span><b>Nunca más te olvidás.</b> Te mandamos una notificación cada día para que no se te pase tu rutina.</span></li>
+   <li><span><b>Tu constancia tiene premio.</b> Día a día se te desbloquean regalos y, a medida que sos constante, te regalamos productos.</span></li>
+   <li><span><b>Seguimiento personalizado.</b> Semana a semana vemos tus avances con vos.</span></li>
+   <li><span><b>Chat de soporte 24/7.</b> Con todo el conocimiento de las dermatólogas y profesionales con los que trabajamos para reparar más de 10.000 uñas en Argentina.</span></li>
   </ul>
   <label class="appsel it-sel" data-p="19900" data-k="app">
    <span class="l"><input type="checkbox"><span class="q">Sumar la App de MiLuz<small>Todo lo de arriba, desde hoy</small></span></span>
    <span class="m">$19.900<small>pago único</small></span>
+  </label>
+ </div>
+
+ <div class="metodo">
+  <div class="ojo">Lo que más nos consultan</div>
+  <h2>Si estás en la menopausia, tu uña <b>necesita algo más</b></h2>
+  <p class="intro">Es de lo más común que nos llega hoy de nuestras clientas: uñas que de un día para el otro se pelan, se quiebran y no crecen como antes. Lo estuvimos viendo con dermatólogas y médicos, y no es casualidad: en esta etapa la uña pierde agua y le empieza a faltar lo que usa para crecer fuerte.</p>
+  <p class="intro">Por eso armamos un método aparte para esta etapa, para acompañar tu rutina con el Fénix.</p>
+  <label class="it" data-p="9950" data-k="ebook">
+   <input type="checkbox">
+   <span class="th"><img src="prod-ebook.jpg" alt="El método desde la raíz"></span>
+   <span><span class="nom">El método desde la raíz</span><span class="det" style="display:block">Para que tus uñas vuelvan a crecer fuertes en la menopausia.</span></span>
+   <span class="pr"><s>$19.900</s><strong>$9.950</strong><br><span class="off">50% OFF</span></span>
   </label>
  </div>
 
