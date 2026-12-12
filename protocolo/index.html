@@ -338,6 +338,10 @@ footer{border-top:1px solid var(--line)}
 .sigue .tot{margin-top:18px}
 :root[data-theme=dark] .metodo{background:#3a1512;color:#f6dede}:root[data-theme=dark] .metodo .intro{color:#ecc9c6}:root[data-theme=dark] .metodo .ojo{background:transparent;color:#ff9a90;border-color:#ff9a90}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .metodo{background:#3a1512;color:#f6dede}:root:not([data-theme=light]) .metodo .intro{color:#ecc9c6}:root:not([data-theme=light]) .metodo .ojo{background:transparent;color:#ff9a90;border-color:#ff9a90}}
+
+.oir{margin-top:12px;width:100%;min-height:44px;border:1.5px solid #511F40;background:var(--card);color:#511F40;font:700 15px Inter,sans-serif;border-radius:10px;cursor:pointer}
+.oir:focus-visible{outline:3px solid #511F40;outline-offset:2px}
+.oir.on{background:#511F40;color:#fff}
 </style>
 
 <header class="band hero">
@@ -655,8 +659,9 @@ footer{border-top:1px solid var(--line)}
    <p class="intro" style="margin-top:10px">Cuidar tus uñas tiene que volverse un hábito, y eso pide constancia, sobre todo los primeros 30 días. Por eso creamos la App de MiLuz: para acompañarte en cada uno.</p>
   </div>
   <figure class="vid cel">
-   <div class="vf"><video src="acompanamiento.mp4" muted loop playsinline preload="metadata" aria-label="Luz cuenta cómo te acompañamos: rutina de 30 días, análisis de avances y siguiente rutina"></video><span class="vtag">▶ Video</span></div>
-   <figcaption>Luz te cuenta cómo te acompañamos</figcaption>
+   <div class="vf"><video id="appVid" src="app-luz.mp4" muted loop playsinline preload="metadata" aria-label="Luz muestra la App de MiLuz por dentro y cuenta cómo funciona"></video><span class="vtag">▶ Video</span></div>
+   <button type="button" class="oir" id="appOir">Escuchar a Luz</button>
+   <figcaption>Luz te muestra la App por dentro</figcaption>
   </figure>
   <ul class="gana">
    <li><span><b>Nunca más te olvidás.</b> Te mandamos una notificación cada día para que no se te pase tu rutina.</span></li>
@@ -810,4 +815,8 @@ location.href='https://miluzcosmetic.com/productos/app-miluz-acompanamiento-pers
 upd();
 }
 })();
+
+/* escuchar a Luz en el video de la App */
+(function(){var v=document.getElementById('appVid'),b=document.getElementById('appOir');if(!v||!b)return;
+b.addEventListener('click',function(){if(v.muted){v.muted=false;v.loop=false;v.currentTime=0;v.controls=true;var p=v.play();if(p&&p.catch)p.catch(function(){});b.textContent='Silenciar';b.classList.add('on')}else{v.muted=true;v.loop=true;b.textContent='Escuchar a Luz';b.classList.remove('on')}})})();
 </script>
